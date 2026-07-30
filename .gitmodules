@@ -1,0 +1,3 @@
+[submodule "holodori-db-eng-diff"]
+	path = holodori-db-eng-diff
+	url = https://github.com/HolodoriDB/holodori-db-eng-diff
